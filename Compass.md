@@ -15,3 +15,10 @@
 
 # [Satellite navigation device](https://en.wikipedia.org/wiki/Satellite_navigation_device):
 
+![Handheld GPS Devices (mapping with the Garmin Montana 700i)](https://github.com/user-attachments/assets/0b2acc28-bf7e-4ef9-a52b-1633d050f859)
+
+![pngimg com - gps_navigator_PNG34](https://github.com/user-attachments/assets/79a0a592-4420-4492-91eb-4f63303f730b)
+
+![7210dd08-bd7d-404a-858e-dda1425a112d](https://github.com/user-attachments/assets/5935ebd2-24ae-4cc2-88d9-76cf338ba813)
+
+![gps-garmin-gpsmapr-65s-687](https://github.com/user-attachments/assets/9b4e58d0-14b5-41da-8510-f452aae35ca6)
