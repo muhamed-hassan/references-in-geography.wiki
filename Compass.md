@@ -9,3 +9,9 @@
 ![s-l1600__57363](https://github.com/user-attachments/assets/4b59dbb5-3612-4695-9411-0ce012ddce71)
 
 ![65d9602f7506074dfa0b3855-sportneer-military-lensatic-sighting](https://github.com/user-attachments/assets/7e87aaba-cc6e-403a-9f7e-d65267f47330)
+
+***
+***
+
+# Satellite navigation device:
+
